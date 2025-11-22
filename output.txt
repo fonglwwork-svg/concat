@@ -1,0 +1,87 @@
+Processing: file3.mp4 + file2_normalized.mp4 -> output.mp4
+
+[16:55:17] Getting video info...
+[16:55:17] Video info completed (0.124 seconds)
+
+Video info:
+codec_name=h264
+width=1080
+height=1920
+pix_fmt=yuv420p
+r_frame_rate=24/1
+
+[16:55:17] Getting audio info...
+[16:55:17] Audio info completed (0.037 seconds)
+
+Audio info:
+codec_name=aac
+sample_rate=44100
+channels=2
+bit_rate=198293
+
+Parsed values:
+FPS: 24/1
+Width: 1080
+Height: 1920
+Pixel Format: yuv420p
+Video Codec: h264
+Sample Rate: 44100
+Audio Channels: 2
+Audio Codec: aac
+Audio Bitrate: 198293
+Resolution: 1080x1920
+
+[16:55:17] Getting video info...
+[16:55:17] Video info completed (0.033 seconds)
+
+Video info:
+codec_name=hevc
+width=1080
+height=1920
+pix_fmt=yuv420p
+r_frame_rate=30/1
+
+[16:55:17] Getting audio info...
+[16:55:17] Audio info completed (0.031 seconds)
+
+Audio info:
+codec_name=aac
+sample_rate=44100
+channels=2
+bit_rate=2094
+
+Parsed values:
+FPS: 30/1
+Width: 1080
+Height: 1920
+Pixel Format: yuv420p
+Video Codec: hevc
+Sample Rate: 44100
+Audio Channels: 2
+Audio Codec: aac
+Audio Bitrate: 2094
+Resolution: 1080x1920
+
+[16:55:17] Checking file1 audio stream...
+[16:55:17] File1 audio check completed (0.037 seconds)
+[16:55:17] Checking file2 audio stream...
+[16:55:17] File2 audio check completed (0.032 seconds)
+
+File1 has audio: YES
+File2 has audio: YES
+Default audio params: -c:a aac -ar 44100 -ac 2 -b:a 2094
+
+[16:55:17] Starting: Processing file2 WITH audio
+[16:55:20] Completed: Processing file2 WITH audio (2.215 seconds)
+
+[16:55:20] Starting: Processing file1 WITH audio
+[16:55:20] Completed: Processing file1 WITH audio (0.049 seconds)
+
+[16:55:20] Starting: Regenerating timestamps for file2
+[16:55:20] Completed: Regenerating timestamps for file2 (0.034 seconds)
+
+[16:55:20] Starting: Final concatenation
+[16:55:20] Completed: Final concatenation (0.054 seconds)
+
+Will try to delete: /Users/tonyfong/go/test/test_old/concat/file1_update.mp4 and more temperatory files
+Done! Output saved as: output.mp4

@@ -1,0 +1,2 @@
+file temp_video1_timestamp.mp4
+file 'normalized.mp4'
